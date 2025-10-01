@@ -1,0 +1,167 @@
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background-color: rgb(71, 151, 241);
+}
+
+.titulo-caja {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: white;
+  margin: 70px;
+}
+
+#contenedor-cajas-1 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#caja-ejemplo-1 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  border: 5px solid black; /* Borde sólido de 5px en los cuatro lados */
+  margin: 15px;     /* Margen exterior en los cuatro lados */
+  margin-top: 50px;        /* Margen superior adicional */
+  background-color: lightblue;
+  align-content: center;
+}
+
+#caja-ejemplo-2 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  border: 8px dashed red; /* Borde punteado de 10px en los cuatro lados */
+  margin: 15px;           /* Margen exterior en los cuatro lados */
+  background-color: lightgreen;
+  align-content: end;
+}
+
+#caja-ejemplo-3 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  border: 3px dotted blue; /* Borde punteado de 10px en los cuatro lados */
+  margin: 15px;     /* Margen exterior en los cuatro lados */
+  margin-top: -50px;     /* Margen superior negativo */
+  background-color: lightcoral;
+  align-content: start;
+}
+
+
+/* ---------------Segunda fila de cajas--------------------------- */
+
+#contenedor-cajas-2 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#caja-ejemplo-4 {
+  width: 200px;/*Anchodelcontenido*/
+  height: 100px;/*Altodelcontenido*/
+  padding: 20px;/*Rellenointernoenloscuatrolados*/
+  border-radius: 20px 2px; /*Bordesredondeados*/
+  margin: 15px;/*Margenexteriorenloscuatrolados*/
+  background-color: lightblue;
+  animation-name: cambiarColor;
+  animation-duration: 5s;/*Dura 5 segundos*/
+  animation-iteration-count: infinite;/* Se repite infinitamente */
+  
+}
+@keyframes cambiarColor { /* Definición de la animación */
+  from { background-color: blue; }
+  to { background-color: red; }
+}
+
+#caja-ejemplo-5 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  border-radius: 10px;   /* Bordes redondeados */
+  margin: 15px;          /* Margen exterior en los cuatro lados */
+  background-color: lightgreen;
+  animation-name: cambiarColor2;
+  animation-duration: 3s;/*Dura 3 segundos*/
+  animation-iteration-count: infinite;/* Se repite infinitamente */
+ 
+
+}
+@keyframes cambiarColor2 { /* Definición de la animación */
+  from { background-color: green; }
+  to { background-color: yellow; }
+}
+
+#caja-ejemplo-6 {
+  width: 200px;/*Anchodelcontenido*/
+  height: 100px;/*Altodelcontenido*/
+  padding: 20px;/*Rellenointernoenloscuatrolados*/
+  border-radius: 100px;/*Bordesredondeados*/
+  margin: 15px;/*Margenexteriorenloscuatrolados*/
+  background-color: lightcoral;
+  animation-name: cambiarColor3;
+  animation-duration: 4s;/*Dura 4 segundos*/
+  animation-iteration-count: infinite;/*Se repite infinitamente*/
+
+}
+@keyframes cambiarColor3 { /* Definición de la animación */
+  from { background-color: rgb(24, 136, 24); }
+  to { background-color: yellow; }
+}
+
+/* ------------------Tercera fila de cajas--------------------- */
+
+
+
+#contenedor-cajas-3 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#caja-ejemplo-7 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  margin: 15px;     /* Margen exterior en los cuatro lados */
+  background-color: lightblue;
+  animation-name: movimientoVertical;
+  animation-duration: 2s; /* Dura 2 segundos */    
+  animation-iteration-count: infinite; /* Se repite infinitamente */
+  animation-timing-function: ease-in-out; /* Suaviza el movimiento */
+}
+
+
+
+#caja-ejemplo-8 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  margin: 15px;           /* Margen exterior en los cuatro lados */
+  background-color: lightgreen;
+  animation-name: movimientoVertical;
+  animation-duration: 3s; /* Dura 3 segundos */    
+  animation-iteration-count: infinite; /* Se repite infinitamente */
+  animation-timing-function: ease-in-out; /* Suaviza el movimiento */
+}
+
+#caja-ejemplo-9 {
+  width: 200px;           /* Ancho del contenido */
+  height: 100px;          /* Alto del contenido */
+  padding: 20px;          /* Relleno interno en los cuatro lados */
+  margin: 15px;     /* Margen exterior en los cuatro lados */
+  background-color: lightcoral;
+  animation-name: movimientoVertical;
+  animation-duration: 4s; /* Dura 4 segundos */    
+  animation-iteration-count: infinite; /* Se repite infinitamente */
+  animation-timing-function: ease-in-out; /* Suaviza el movimiento */
+}
+
+@keyframes movimientoVertical {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
